@@ -1,9 +1,11 @@
+<!DOCTYPE html>
 <html lang="fr">
 <head>
   <meta charset="UTF-8" />
-  <title>Carte de visite – Rémi Delion</title>
+  <title>Carte de visite – DELION REMI</title>
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
+  <!-- AJOUT : colore les barres blanches du haut/bas de Safari -->
   <meta name="theme-color" media="(prefers-color-scheme: light)" content="#0a0f1b">
   <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0a0f1b">
 
@@ -16,6 +18,7 @@
     }
 
     body {
+      /* avant : min-height: 100vh; */
       min-height: 100dvh;
       display: flex;
       align-items: center;
@@ -34,6 +37,7 @@
       border-radius: 28px;
       padding: 26px 20px 22px;
 
+      /* ---- AJOUT : cadre néon blanc ---- */
       border: 2px solid rgba(255, 255, 255, 0.75);
       box-shadow:
         0 0 12px rgba(255, 255, 255, 0.65),
@@ -41,6 +45,7 @@
         0 0 42px rgba(255, 255, 255, 0.25),
         0 0 65px rgba(0, 0, 0, 0.7),
         0 25px 60px rgba(0, 0, 0, 0.9);
+      /* ---- FIN AJOUT ---- */
 
       background: linear-gradient(155deg, #0a0f1b 0%, #121929 40%, #0b0f18 100%);
       display: flex;
@@ -94,7 +99,7 @@
       margin-top: 2px;
     }
 
-    /* Boutons */
+    /* Boutons sobres */
     .actions {
       display: flex;
       justify-content: center;
@@ -132,14 +137,17 @@
       font-size: 1.1rem;
     }
 
+    /* Téléphone – rouge profond */
     .action-btn.phone {
       background: linear-gradient(135deg, #8f252b, #64161a);
     }
 
+    /* Mail – bleu profond */
     .action-btn.mail {
       background: linear-gradient(135deg, #35548a, #23345b);
     }
 
+    /* Site – gris bleu foncé */
     .action-btn.site {
       background: linear-gradient(135deg, #3b404c, #262a34);
     }
@@ -202,11 +210,11 @@
       <!-- Identité -->
       <div class="identity">
         <div class="company">SAS LUDOVIC ROBERT</div>
-        <div class="name">Rémi Delion</div>
+        <div class="name">DELION REMI</div>
         <div class="role">Conducteur de travaux / Métreur</div>
       </div>
 
-      <!-- Boutons -->
+      <!-- Boutons sobres -->
       <div class="actions">
         <a class="action-btn phone" href="tel:0687152901">
           <span class="icon">📞</span>
@@ -221,11 +229,11 @@
           <span>Site web</span>
         </a>
 
-        <!-- Bouton Ajouter le contact (vCard) -->
+        <!-- Bouton Ajouter le contact (vCard correcte) -->
         <a
           class="action-btn site"
-          href="data:text/vcard;charset=utf-8,BEGIN%3AVCARD%0AVERSION%3A3.0%0AFN%3AR%C3%A9mi%20Delion%0AN%3ADelion%3BR%C3%A9mi%3B%3B%3B%0AORG%3ASAS%20LUDOVIC%20ROBERT%0ATITLE%3AConducteur%20de%20travaux%20%2F%20M%C3%A9treur%0ATEL%3BTYPE%3Dcell%3A0687152901%0AEMAIL%3Ardelion%40robert-platrerie.fr%0AURL%3Ahttps%3A%2F%2Fwww.robert-platrerie-lemans.fr%0AEND%3AVCARD"
-          download="Remi_Delion.vcf"
+          href="data:text/vcard;charset=utf-8,BEGIN%3AVCARD%0AVERSION%3A3.0%0AFN%3ADenis%20Lebesle%0AN%3ALebesle%3BDenis%3B%3B%3B%0AORG%3ASAS%20LUDOVIC%20ROBERT%0ATITLE%3ACharg%C3%A9%20d%27affaires%0ATEL%3BTYPE%3Dcell%3A0673865797%0AEMAIL%3Adlebesle%40robert-platrerie.fr%0AURL%3Ahttps%3A%2F%2Fwww.robert-platrerie-lemans.fr%0AEND%3AVCARD"
+          download="Denis_Lebesle.vcf"
         >
           <span class="icon">➕</span>
           <span>Ajouter</span>
